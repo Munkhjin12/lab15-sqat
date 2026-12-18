@@ -50,6 +50,11 @@ class CalculatorTest {
     }
 
     @Test
+    void multiplyTwoNegativeNumbers() {
+        assertEquals(12, calc.multiply(-3, -4));
+    }
+
+    @Test
     void divideEvenly() {
         assertEquals(5, calc.divide(10, 2));
     }
