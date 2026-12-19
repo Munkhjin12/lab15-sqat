@@ -74,4 +74,19 @@ class CalculatorTest {
     void divideByNegativeOne() {
         assertEquals(-7, calc.divide(7, -1));
     }
+
+    @Test
+    void percentOfKeepsFractionalPart() {
+        assertEquals(12.5, calc.percentOf(1, 8));
+    }
+
+    @Test
+    void percentOfZeroBaseReturnsZero() {
+        assertEquals(0.0, calc.percentOf(7, 0));
+    }
+
+    @Test
+    void percentOfLargestIntAsBothInputs() {
+        assertEquals(100.0, calc.percentOf(Integer.MAX_VALUE, Integer.MAX_VALUE));
+    }
 }
